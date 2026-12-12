@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#111 Resume Page — Beginner</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><svg viewBox="0 0 48 48"><rect x="10" y="4" width="28" height="40" rx="3" fill="#fff"/><rect x="16" y="12" width="16" height="4" fill="#16283f"/><rect x="16" y="21" width="16" height="3" fill="#c9a227"/><rect x="16" y="28" width="12" height="3" fill="#999"/><rect x="16" y="35" width="14" height="3" fill="#999"/></svg>
+<div><h1>#111 Resume Page</h1><span>Beginner · TOUSI 152 Projects</span></div></header>
+<main>
+<section class="panel" id="editor"><h2 style="margin-top:0">Edit your resume</h2>
+<p style="font-family:Arial;font-size:13px">Sample person below — replace every field with your own. Autosaves in this browser only.</p>
+<label>Full name *</label><input id="name"><label>Job title</label><input id="title">
+<label>Email</label><input id="email" type="email"><label>Phone</label><input id="phone"><label>City</label><input id="city">
+<label>Summary</label><textarea id="summary" rows="4"></textarea>
+<label>Skills (name:level 0-100, comma separated)</label><textarea id="skills" rows="3" placeholder="JavaScript:80, Python:70"></textarea>
+<h3>Experience</h3><div id="expList"></div><button id="addExp" class="alt">+ Add experience</button>
+<h3>Education</h3><div id="eduList"></div><button id="addEdu" class="alt">+ Add education</button>
+<div style="margin-top:16px"><button id="printBtn">Print / Save PDF</button><button id="resetBtn" class="danger">Reset sample</button></div>
+<p class="msg" id="msg"></p></section>
+<section id="preview"></section>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
